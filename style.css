@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+body {
+  background-color: hsl(0, 0%, 8%);
+  color: hsl(0, 0%, 20%);
+  font-size: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.container {
+  width: 350px;
+  background-color: hsl(0, 0%, 12%);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.profile {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.profile img {
+  width: 100px;
+  height: 100px;
+  display: block;
+  border-radius: 50%;
+}
+h1.name {
+  color: hsl(0, 0%, 100%);
+  font-size: 1.4rem;
+  margin-top: 20px;
+  font-weight: 600;
+}
+p.address {
+  color: hsl(75, 94%, 57%);
+  font-size: 0.9rem;
+  margin-top: 10px;
+  font-weight: 500;
+}
+p.descript {
+  color: hsl(0, 0%, 60%);
+  font-size: 0.8rem;
+  margin-top: 20px;
+}
+.links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.btn {
+  text-decoration: none;
+  display: block;
+  min-width: 280px;
+  text-align: center;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: hsl(0, 0%, 100%);
+  background-color: hsl(0, 0%, 20%);
+  transition: background-color 0.3s, color 0.3s;
+}
+.btn:hover {
+  background-color: hsl(75, 94%, 57%);
+  color: hsl(0, 0%, 8%);
+  cursor: pointer, auto;
+}
+
+@media (max-width: 567px) {
+  .container {
+    width: 300px;
+  }
+  .btn {
+    min-width: 250px;
+  }
+}
